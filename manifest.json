@@ -1,0 +1,15 @@
+{
+  "name": "Świąteczny Trener Społeczny",
+  "short_name": "Kalendarz 24",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f2e22",
+  "theme_color": "#8b1e24",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
